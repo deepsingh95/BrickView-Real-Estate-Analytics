@@ -159,7 +159,7 @@ cd app
 python -m streamlit run Home.py
 ```
 
-Open browser at: **http://localhost:8501**
+Open browser at: ****
 
 ---
 
